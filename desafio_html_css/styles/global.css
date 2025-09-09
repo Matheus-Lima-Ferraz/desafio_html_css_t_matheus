@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --cor-lilas-escuro: #673ab7;
+    --cor-lilas-claro: #9575cd;
+    --cor-branco: #ffffff;
+
+    --borda: 1px solid var(--cor-lilas-claro);
+    --borda-arredondada: 2px;
+
+    --tamanho-fonte-lg: 20px;
+    --tamanho-fonte-md: 16px;
+    --tamanho-fonte-sm: 14px;
+    --tamanho-fonte-pf: 35px;
+
+}
